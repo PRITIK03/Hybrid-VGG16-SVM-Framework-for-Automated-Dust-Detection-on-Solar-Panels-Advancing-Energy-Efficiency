@@ -1,6 +1,6 @@
 <div align="center">
 
-# Solaris.
+# Solaris
 ### The quiet cost of a dusty panel is still a cost.
 
 A focused inspection tool that turns a solar-panel image into a dust reading and a clear next step.
